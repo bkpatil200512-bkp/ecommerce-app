@@ -1,11 +1,12 @@
 import products from "../products";
+import "./Home.js";
 
 function Home({ addToCart }) {
   return (
-    <div>
-      <h2>Products</h2>
+    <div className="home">
       {products.map((item) => (
-        <div key={item.id}>
+        <div className="card" key={item.id}>
+          <img src={item.image} alt={item.name} />
           <h3>{item.name}</h3>
           <p>₹{item.price}</p>
           <button onClick={() => addToCart(item)}>

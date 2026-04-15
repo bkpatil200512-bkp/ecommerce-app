@@ -12,10 +12,11 @@ function App() {
 
   return (
     <BrowserRouter>
-      <nav>
-        <Link to="/">Home</Link> | 
-        <Link to="/cart">Cart ({cart.length})</Link>
-      </nav>
+      <nav style={{background:"#131921", color:"white", padding:"10px"}}>
+        <h2>Amazon Clone</h2>
+        <Link to="/" style={{color:"white", marginRight:"10px"}}>Home</Link>
+        <Link to="/cart" style={{color:"white"}}>Cart ({cart.length})</Link>
+      </nav> 
 
       <Routes>
         <Route path="/" element={<Home addToCart={addToCart} />} />
