@@ -3,6 +3,9 @@ import "./Home.js";
 
 function Home({ addToCart }) {
   return (
+    <div className="banner">
+       <img src="https://via.placeholder.com/1200x300" alt="banner" />
+    
     <div className="home">
       {products.map((item) => (
         <div className="card" key={item.id}>
@@ -14,6 +17,7 @@ function Home({ addToCart }) {
           </button>
         </div>
       ))}
+    </div>
     </div>
   );
 }
